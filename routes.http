@@ -1,0 +1,50 @@
+### Users
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "name": "Joao da Silva",
+  "birthDate": "1995-06-15",
+  "sex": "M",
+  "address": "Rua sem saida, 123"
+}
+
+###
+GET http://localhost:3000/users
+
+### Authors
+POST http://localhost:3000/authors
+Content-Type: application/json
+
+{
+  "name": "Machado de Assis",
+  "birthDate": "1839-06-21",
+  "sex": "M",
+  "writingGenre": "Fiction"
+}
+
+###
+GET http://localhost:3000/authors
+
+### Books
+POST http://localhost:3000/books
+Content-Type: application/json
+
+{
+  "title": "Dom Casmurro",
+  "synopsis": "Um cara com ciumes demais...",
+  "year": 1899,
+  "author": "{{authorId}}"
+}
+
+###
+GET http://localhost:3000/books
+
+### Loans
+POST http://localhost:3000/loans
+Content-Type: application/json
+
+{
+  "userId": "{{userId}}",
+  "bookId": "{{bookId}}"
+}

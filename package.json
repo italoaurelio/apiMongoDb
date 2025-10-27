@@ -1,0 +1,14 @@
+{
+  "name": "api-mongodb-library",
+  "version": "0.1.0",
+  "description": "API simples para gerenciamento de biblioteca usando Express + Mongoose",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "collections": "node scripts/collections.js"
+  },
+  "keywords": ["express", "mongoose", "mongodb", "biblioteca"],
+  "author": "aluno senai",
+  "license": "MIT"
+}
